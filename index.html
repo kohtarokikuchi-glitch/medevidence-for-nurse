@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17783682823"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-17783682823', {
+        'linker': {
+          'domains': ['vercel.app', 'med-evidence.com'],
+          'accept_incoming': true
+        }
+      });
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <!-- 既定はAコピー側のメタ。/b に応じて App 側で差し替える -->
+    <title>メドエビデンス｜看護師向けエビデンス検索AI - 業務中の数分で文献ベースの回答</title>
+    <meta name="description" content="中堅看護師のためのエビデンス検索AI。文献明示で信頼性◎、業務中の数分で機序が分かる。スマホで使える専用アプリ。無料登録。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="医師に聞きにくい機序を、業務中の数分で。" />
+    <meta property="og:description" content="文献に基づいて答える、看護師のための専用AIアシスタント。" />
+    <meta property="og:image" content="/hero-nurse.jpg" />
+    <meta property="og:url" content="https://medevidence-for-nurse.vercel.app/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="/logo.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-heading: 'Noto Sans JP', sans-serif;
+        --font-body: 'Noto Sans JP', sans-serif;
+        --primary: #2563eb;
+        --primary-foreground: #ffffff;
+        --primary-50: #eff6ff;
+        --primary-600: #2563eb;
+        --primary-700: #1d4ed8;
+      }
+      body {
+        font-family: var(--font-body);
+        background: #f8fafc;
+        color: #0f172a;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+        text-wrap: balance;
+        line-break: strict;
+        word-break: auto-phrase;
+      }
+      p {
+        text-wrap: pretty;
+        line-break: strict;
+        word-break: auto-phrase;
+      }
+      /* スクロールバー細く */
+      html { scroll-behavior: smooth; }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
