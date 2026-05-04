@@ -1,6 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle2 } from 'lucide-react';
+import { Button } from './Button';
+import type { Variant } from '../lib/gtag';
+import { handleCtaClick } from '../lib/gtag';
+
+interface HowItWorksProps {
+  variant: Variant;
+}
 
 const steps = [
   {
@@ -29,7 +36,7 @@ const highlights = [
   'スマホ／PC両対応',
 ];
 
-export const HowItWorks: React.FC = () => {
+export const HowItWorks: React.FC<HowItWorksProps> = ({ variant }) => {
   return (
     <section id="how" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto max-w-6xl px-4 sm:px-6">
@@ -47,7 +54,7 @@ export const HowItWorks: React.FC = () => {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="relative"
             >
-              <div className="bg-gradient-to-br from-blue-50 to-white rounded-2xl p-6 md:p-7 ring-1 ring-blue-100 h-full">
+              <div className="bg-gradient-to-br from-blue-50 to-white rounded-2xl p-6 md:p-7 ring-1 ring-blue-100 h-full flex flex-col">
                 <div className="flex items-center gap-3 mb-4">
                   <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue-600 text-white font-black text-lg">
                     {s.n}
@@ -57,7 +64,19 @@ export const HowItWorks: React.FC = () => {
                   </span>
                 </div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2">{s.title}</h3>
-                <p className="text-sm md:text-base text-slate-600 leading-relaxed">{s.body}</p>
+                <p className="text-sm md:text-base text-slate-600 leading-relaxed flex-1">{s.body}</p>
+                {s.n === 1 && (
+                  <div className="mt-5">
+                    <Button
+                      variant="primary"
+                      size="md"
+                      fullWidth
+                      onClick={() => handleCtaClick(variant, 'step1')}
+                    >
+                      無料で始める
+                    </Button>
+                  </div>
+                )}
               </div>
             </motion.li>
           ))}
