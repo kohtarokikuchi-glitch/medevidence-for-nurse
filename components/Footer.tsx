@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
           <div>
             <p className="text-sm text-slate-400">© 2026 Medical Horizon, Inc.</p>
             <p className="mt-1 text-xs text-slate-500">
-              中堅看護師のためのエビデンスベースAIアシスタント
+              看護師のためのエビデンスベースAIアシスタント
             </p>
           </div>
           <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">

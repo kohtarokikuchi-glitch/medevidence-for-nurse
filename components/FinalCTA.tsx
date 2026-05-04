@@ -26,7 +26,7 @@ export const FinalCTA: React.FC<FinalCTAProps> = ({ variant }) => {
           className="text-center"
         >
           <p className="text-blue-100 text-sm font-medium mb-3">
-            3〜5年目の病棟看護師のあなたへ
+            看護師のあなたへ
           </p>
           <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-5">
             「医師に聞きにくい」「ChatGPTでは不安」を、<br className="hidden md:block" />

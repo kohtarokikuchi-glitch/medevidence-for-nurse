@@ -16,7 +16,7 @@ const copy = {
   },
   B: {
     h1: ['あなたの判断を、', '文献で裏付ける。'],
-    h2: '中堅看護師のためのエビデンスベースAIアシスタント。',
+    h2: '看護師のためのエビデンスベースAIアシスタント。',
   },
 } as const;
 
@@ -47,7 +47,7 @@ export const Hero: React.FC<HeroProps> = ({ variant }) => {
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           >
             <p className="text-sm md:text-base text-slate-500 mb-3 font-medium">
-              3〜5年目の病棟看護師のあなたへ
+              看護師のあなたへ
             </p>
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] leading-[1.25] font-black text-slate-900 tracking-tight">
               {h1.map((line, i) => (

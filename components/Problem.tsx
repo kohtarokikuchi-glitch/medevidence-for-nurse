@@ -28,7 +28,7 @@ export const Problem: React.FC = () => {
           こんなこと、ありませんか？
         </h2>
         <p className="text-center text-slate-600 mb-10 md:mb-14">
-          中堅期の看護師が抱える「聞きにくい・調べにくい」3つの壁
+          日々の業務で出会う「聞きにくい・調べにくい」3つの壁
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6">
