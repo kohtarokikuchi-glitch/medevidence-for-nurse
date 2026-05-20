@@ -3,7 +3,8 @@
 // LPからはサブCV「LP CTA クリック（看護師LP）」のみ送る。
 
 const NURSE_LP_CTA_LABEL = 'AW-17783682823/ccuTCJPYkaccEIfu9Z9C';
-const APP_URL = 'https://www.med-evidence.com/ja';
+// CTA着地点: 新規登録ページに直接遷移（旧 /login 動線で離脱が大きかったため、2026-05-21 変更）
+const APP_URL = 'https://www.med-evidence.com/ja/register';
 
 export type Variant = 'A' | 'B';
 
